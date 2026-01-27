@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Flávio 👋
 
-<!--
-**FlavioChaves-dev/FlavioChaves-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About me:
+- 🎓 I'm a **Software Engineering student**
+- 💻 Interested in **Back-end and Web Development**
+- 📚 Currently improving my skills and building projects
+- 🧪 Experience with **software testing and use case creation**
+- 🚀 Focused on learning, practicing, and growing as a developer
+- 🤝 Open to collaborating on academic and personal projects
 
-Here are some ideas to get you started:
+### Languages and technologies:
+- 🟨 JavaScript  
+- ☕ Java  
+- 🐍 Python  
+- 🌐 HTML & CSS  
+- 🐘 PostgreSQL  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & interests:
+- 🧠 Problem solving & logical thinking
+- 🛠️ Git & GitHub
+- 📈 Continuous learning
+
+📫 Feel free to explore my repositories and follow my journey!
