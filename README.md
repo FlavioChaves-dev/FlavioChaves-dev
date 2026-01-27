@@ -21,3 +21,4 @@
 - 📈 Continuous learning
 
 📫 Feel free to explore my repositories and follow my journey!
+<img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/8b5aaf22-c028-43a4-b696-cd8c9828590c" />
