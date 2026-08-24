@@ -5,7 +5,7 @@
 
 ### About me:
 - 🎓 I'm a **Software Engineering student**
-- 💻 Interested in **Back-end and Web Development**
+- 💻 Interested in **Data and AI**
 - 📚 Currently improving my skills and building projects
 - 🧪 Experience with **software testing and use case creation**
 - 🚀 Focused on learning, practicing, and growing as a developer
