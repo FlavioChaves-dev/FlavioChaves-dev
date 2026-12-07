@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00d9ff&height=200&section=header&text=Fl%C3%A1vio%20Chaves&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Python%20%E2%80%A2%20SQL%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20Dados%20%26%20IA&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00d9ff&height=200&section=header&text=Fl%C3%A1vio%20Chaves&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Python%20%E2%80%A2%20SQL%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20Dados%20%E2%80%A2%20IA&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=%3E+Engenharia+de+Software+%26+Pesquisa+na+ATI-TO;%3E+Python+%7C+SQL+%7C+Power+BI+%7C+PostgreSQL+%7C+MongoDB;%3E+Dados%2C+IA%2C+Testes+de+Software+e+Casos+de+Uso;%3E+Construindo+projetos+com+POO+e+Clean+Code" alt="Typing SVG" /></a>
 
